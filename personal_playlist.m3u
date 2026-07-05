@@ -112,10 +112,10 @@ http://starhub.pro/live/farhat-3379/67897-913379/745270.ts
 #EXTINF:-1 tvg-id="01" tvg-name="FWC_26" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBRUW_HQlfMZcLRYSq9YZTXvTD-rZItpwhgMMSnxPjunT_q0mxQVhoybBX&s=10" group-title="SPORTS"IDMAN_TV_HD
 https://str2.yodacdn.net/idman_300_to_small/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="01" tvg-name="FWC_26" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBRUW_HQlfMZcLRYSq9YZTXvTD-rZItpwhgMMSnxPjunT_q0mxQVhoybBX&s=10" group-title="ISLAMIC"SAUDI_QURAN_TV
+#EXTINF:-1 tvg-id="01" tvg-name="FWC_26" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mesiGG76gww2WnpFVUFbMz-s2d4IjJJVhDqJuCVscqKLY=s900-c-k-c0x00ffffff-no-rj" group-title="ISLAMIC"SAUDI_QURAN_TV
 https://vodzong.mjunoon.tv:8087/streamtest/SaudiQuran-142/playlist.m3u8
 
-#EXTINF:-1 tvg-id="01" tvg-name="FWC_26" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBRUW_HQlfMZcLRYSq9YZTXvTD-rZItpwhgMMSnxPjunT_q0mxQVhoybBX&s=10" group-title="ISLAMIC"SAUDI_SUNNAH_TV
+#EXTINF:-1 tvg-id="01" tvg-name="FWC_26" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKTa1r1mobA7kBB7rG4h-eyHPD2RsHSqLxA4rjpPT1WA&s=10" group-title="ISLAMIC"SAUDI_SUNNAH_TV
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/SaudiSunnah-141/playlist.m3u8
 
 #EXTINF:-1 tvg-id="01" tvg-name="FWC_26" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBRUW_HQlfMZcLRYSq9YZTXvTD-rZItpwhgMMSnxPjunT_q0mxQVhoybBX&s=10" group-title="SPORTS"DSPORTS_HD
